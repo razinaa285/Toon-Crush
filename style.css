@@ -1,0 +1,56 @@
+.grid {
+    height: 560px;
+    width: 560px;
+    display:flex;
+    flex-wrap: wrap;
+  
+    
+}
+.grid div {
+    height: 70px;
+    width: 70px;
+    border: 1px solid rgba(232, 229, 229, 0.647);
+    box-sizing: border-box;
+    border-radius: 12px;
+    background-color: rgba(218, 159, 91, 0.379);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/*.grid div {
+    height: 70px;
+    width: 70px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}*/
+
+
+body {
+    background-image: url('./image/bg3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap');
+
+.score-container {
+    font-family: 'Baloo 2', cursive;
+    color: black;
+    font-weight: 800;
+    font-size: 42px;
+    padding-bottom: 20px;
+    gap: 10px;
+    font-variant: small-caps;
+}
+
+#score {
+    color: yellow;
+}
