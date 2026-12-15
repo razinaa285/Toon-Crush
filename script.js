@@ -42,6 +42,7 @@
         squares.forEach(square => square.addEventListener('dragenter', dragEnter))
         squares.forEach(square => square.addEventListener('dragleave', dragLeave))
         squares.forEach(square => square.addEventListener('drop', dragDrop))
+        
 
         function dragStart() {
             colorBeingDragged = this.style.backgroundImage

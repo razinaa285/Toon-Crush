@@ -3,7 +3,7 @@
     width: 560px;
     display:flex;
     flex-wrap: wrap;
-    touch-action: none;
+    
   
     
 }
@@ -18,12 +18,7 @@
     background-position: center;
     background-repeat: no-repeat;
 }
-/*.grid div {
-    height: 70px;
-    width: 70px;
-    border: 1px solid black;
-    box-sizing: border-box;
-}*/
+
 
 
 body {
