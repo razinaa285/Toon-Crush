@@ -52,3 +52,7 @@ Through this project, I practised:
 - Arrays and loops.
 - Dynamic updates to webpage elements.
 - Building interactive browser-based applications.
+
+## Game Preview
+
+![Toon Crush Game](toon-crush-preview.png)
